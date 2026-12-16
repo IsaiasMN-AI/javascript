@@ -1,0 +1,102 @@
+[
+  {
+    "nome": "Miguel",
+    "email": "miguel@email.com.br",
+    "salario": 27211,
+    "estado": "MG",
+    "empresa": "Facebook",
+    "idade": 34,
+    "sexo": "",
+    "cpf": "362.418.524-18"
+  },
+  {
+    "nome": "Sophia",
+    "email": "sophia@empresa.com.br",
+    "salario": 6971,
+    "estado": "DF",
+    "empresa": "Plastic Co.",
+    "idade": 25,
+    "sexo": "F",
+    "cpf": "742.316.671-52"
+  },
+  {
+    "nome": "Lucas",
+    "email": "lucas@techbrasil.com.br",
+    "salario": 12450,
+    "estado": "SP",
+    "empresa": "Google",
+    "idade": 29,
+    "sexo": "M",
+    "cpf": "415.829.304-90"
+  },
+  {
+    "nome": "Helena",
+    "email": "helena@email.com.br",
+    "salario": 8900,
+    "estado": "RJ",
+    "empresa": "Nubank",
+    "idade": 31,
+    "sexo": "F",
+    "cpf": "528.391.047-41"
+  },
+  {
+    "nome": "Gabriel",
+    "email": "gabriel@empresa.com.br",
+    "salario": 5320,
+    "estado": "RS",
+    "empresa": "Mercado Livre",
+    "idade": 23,
+    "sexo": "M",
+    "cpf": "639.402.158-05"
+  },
+  {
+    "nome": "Mariana",
+    "email": "mariana@inovacao.com.br",
+    "salario": 18600,
+    "estado": "PR",
+    "empresa": "Amazon",
+    "idade": 38,
+    "sexo": "F",
+    "cpf": "147.258.369-82"
+  },
+  {
+    "nome": "Rafael",
+    "email": "rafael@email.com.br",
+    "salario": 9750,
+    "estado": "BA",
+    "empresa": "Petrobras",
+    "idade": 42,
+    "sexo": "M",
+    "cpf": "852.963.741-00"
+  },
+  {
+    "nome": "Beatriz",
+    "email": "beatriz@corporativo.com.br",
+    "salario": 15200,
+    "estado": "SC",
+    "empresa": "iFood",
+    "idade": 27,
+    "sexo": "F",
+    "cpf": "294.817.365-55"
+  },
+  {
+    "nome": "Thiago",
+    "email": "thiago@empresa.com.br",
+    "salario": 7480,
+    "estado": "PE",
+    "empresa": "Ambev",
+    "idade": 35,
+    "sexo": "",
+    "cpf": "718.293.645-37"
+  },
+  {
+    "nome": "Camila",
+    "email": "camila@email.com.br",
+    "salario": 21300,
+    "estado": "MS",
+    "empresa": "Microsoft",
+    "idade": 40,
+    "sexo": "F",
+    "cpf": "903.182.746-04"
+  }
+]
