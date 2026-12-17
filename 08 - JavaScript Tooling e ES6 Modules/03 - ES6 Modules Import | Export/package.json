@@ -1,0 +1,25 @@
+{
+  "name": "02---webpack-(boilerplate)",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "webpack": "webpack -w"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@babel/cli": "^7.29.20",
+    "@babel/core": "^7.29.20",
+    "@babel/preset-env": "^7.29.20",
+    "babel-loader": "^10.1.1",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3"
+  },
+  "dependencies": {
+    "core-js": "^3.51.0",
+    "regenerator-runtime": "^0.14.1"
+  }
+}
