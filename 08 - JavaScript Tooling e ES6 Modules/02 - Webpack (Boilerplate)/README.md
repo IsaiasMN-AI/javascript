@@ -29,5 +29,5 @@ Deve ficar assim:
 Crie e configure o arquivo `webpack.config.js` caso ainda não tenha.
 Para iniciar a geração automatica a cada salvamento do arquivo, rode o comando:
 ```bash
-npm run gerawebpack
+npm run webpack
 ```
