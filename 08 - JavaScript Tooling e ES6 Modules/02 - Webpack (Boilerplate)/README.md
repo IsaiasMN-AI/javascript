@@ -23,7 +23,7 @@ Deve ficar assim:
 ```
 "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "gerawebpack": "webpack -w"
+    "webpack": "webpack -w"
   }
 ```
 Crie e configure o arquivo `webpack.config.js` caso ainda não tenha.
